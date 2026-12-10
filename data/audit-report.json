@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-09T21:29:00.733Z",
-  "dataLastUpdated": "2026-12-09T21:27:36.168Z",
+  "generatedAt": "2026-12-10T23:15:16.578Z",
+  "dataLastUpdated": "2026-12-10T23:14:09.264Z",
   "status": "OK",
   "latest": {
     "cnb_repo_2w": {
       "period": "2026-12",
-      "obsDate": "2026-12-09",
+      "obsDate": "2026-12-10",
       "quarter": null
     },
     "pribor_1m": {
       "period": "2026-12",
-      "obsDate": "2026-12-02",
+      "obsDate": "2026-12-03",
       "quarter": null
     },
     "pribor_3m": {
       "period": "2026-12",
-      "obsDate": "2026-12-02",
+      "obsDate": "2026-12-03",
       "quarter": null
     },
     "pribor_12m": {
       "period": "2026-12",
-      "obsDate": "2026-12-02",
+      "obsDate": "2026-12-03",
       "quarter": null
     },
     "irs_3y": null,
     "irs_5y": null,
     "cpi_yoy": {
-      "period": "2026-10",
+      "period": "2026-11",
       "obsDate": null,
       "quarter": null
     },
@@ -47,12 +47,12 @@
     },
     "fx_eur": {
       "period": "2026-12",
-      "obsDate": "2026-12-09",
+      "obsDate": "2026-12-10",
       "quarter": null
     },
     "fx_usd": {
       "period": "2026-12",
-      "obsDate": "2026-12-09",
+      "obsDate": "2026-12-10",
       "quarter": null
     }
   },
@@ -111,7 +111,7 @@
       "id": "cpi_yoy",
       "name": "Inflace CPI y/y – všechny měsíce od 2015",
       "source": "ČSÚ DataStat WCEN01",
-      "compared": 142,
+      "compared": 143,
       "mismatches": 0,
       "maxAbsDiff": 0,
       "details": [],
