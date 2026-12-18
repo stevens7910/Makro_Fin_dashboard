@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-17T13:34:19.998Z",
-  "dataLastUpdated": "2026-12-17T13:33:23.194Z",
+  "generatedAt": "2026-12-18T13:07:32.113Z",
+  "dataLastUpdated": "2026-12-18T13:06:26.718Z",
   "status": "OK",
   "latest": {
     "cnb_repo_2w": {
       "period": "2026-12",
-      "obsDate": "2026-12-17",
+      "obsDate": "2026-12-18",
       "quarter": null
     },
     "pribor_1m": {
       "period": "2026-12",
-      "obsDate": "2026-12-10",
+      "obsDate": "2026-12-11",
       "quarter": null
     },
     "pribor_3m": {
       "period": "2026-12",
-      "obsDate": "2026-12-10",
+      "obsDate": "2026-12-11",
       "quarter": null
     },
     "pribor_12m": {
       "period": "2026-12",
-      "obsDate": "2026-12-10",
+      "obsDate": "2026-12-11",
       "quarter": null
     },
     "irs_3y": null,
@@ -47,12 +47,12 @@
     },
     "fx_eur": {
       "period": "2026-12",
-      "obsDate": "2026-12-16",
+      "obsDate": "2026-12-17",
       "quarter": null
     },
     "fx_usd": {
       "period": "2026-12",
-      "obsDate": "2026-12-16",
+      "obsDate": "2026-12-17",
       "quarter": null
     }
   },
