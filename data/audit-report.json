@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T13:07:32.113Z",
-  "dataLastUpdated": "2026-12-18T13:06:26.718Z",
+  "generatedAt": "2026-12-19T12:37:08.288Z",
+  "dataLastUpdated": "2026-12-19T12:36:15.626Z",
   "status": "OK",
   "latest": {
     "cnb_repo_2w": {
       "period": "2026-12",
-      "obsDate": "2026-12-18",
+      "obsDate": "2026-12-19",
       "quarter": null
     },
     "pribor_1m": {
@@ -47,12 +47,12 @@
     },
     "fx_eur": {
       "period": "2026-12",
-      "obsDate": "2026-12-17",
+      "obsDate": "2026-12-18",
       "quarter": null
     },
     "fx_usd": {
       "period": "2026-12",
-      "obsDate": "2026-12-17",
+      "obsDate": "2026-12-18",
       "quarter": null
     }
   },
