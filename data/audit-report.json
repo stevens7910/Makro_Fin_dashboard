@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T14:08:13.119Z",
-  "dataLastUpdated": "2026-12-23T14:07:12.439Z",
+  "generatedAt": "2026-12-24T14:11:00.261Z",
+  "dataLastUpdated": "2026-12-24T14:10:06.494Z",
   "status": "OK",
   "latest": {
     "cnb_repo_2w": {
       "period": "2026-12",
-      "obsDate": "2026-12-23",
+      "obsDate": "2026-12-24",
       "quarter": null
     },
     "pribor_1m": {
